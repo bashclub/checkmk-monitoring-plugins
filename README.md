@@ -1,17 +1,6 @@
 # checkmk-monitoring-plugins
-A collection of monitoring plugins for checkmk >= 2.0
 
-## running-kernel (Checkmk Agent local check)
-Compares the running kernel with the latest installed kernel on Debian based systems and will change state to WARN if a newer kernel version is installed and the system needs a reboot.
+⚠️ Dieses Repository wird nicht mehr gepflegt.
+Die Plugins werden jetzt im Push-Agent für Checkmk weiterentwickelt: cmk-push-agent/usr/share/cmk-push-agent/plugins/. Sie laufen auch mit dem normalen Checkmk-Agenten: Datei nach /usr/lib/check_mk_agent/plugins/ kopieren und ausführbar machen.
 
-#### Installation
-Just execute the following command to install the plugin on your machine to monitor:
-```
-wget -O /usr/lib/check_mk_agent/local/check_running_kernel https://github.com/bashclub/checkmk-monitoring-plugins/raw/main/running-kernel/check_running_kernel
-chmod +x /usr/lib/check_mk_agent/local/check_running_kernel
-```
-The check will be detected automatically by CheckMK Discovery.
-
-# Author
-### Thorsten Spille
-[<img src="https://storage.ko-fi.com/cdn/brandasset/kofi_s_tag_dark.png" rel="Support me on Ko-Fi">](https://ko-fi.com/thorakel)
+This repository is no longer maintained. The plugins now live in the Checkmk push agent (link above) and also work with the regular Checkmk agent.
